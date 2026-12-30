@@ -7,9 +7,10 @@ length(heroes)
 element = ["adarsh","satyam","arshit","shiva"]
 heroes =  ['adarsh','ghiraff','king khan','lion']
 def print_element(list):
-    print(list)
-print_element(element)
+    for item in list:
+      print(item,end=" ")
 print_element(heroes)
+print_element(element)
 
 
 
