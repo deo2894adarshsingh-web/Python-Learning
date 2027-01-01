@@ -8,6 +8,3 @@ def mul(a,b,c):
     return multiply
 print(mul(4,7,9))
 
-
-len()
-range()
